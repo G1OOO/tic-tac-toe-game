@@ -1,0 +1,71 @@
+body {
+    background-color: #f4f1ea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.container {
+    text-align: center;
+    width: 320px;
+}
+
+h1 {
+    font-weight: normal;
+    margin-bottom: 5px;
+    font-size: 28px;
+}
+
+.header-line {
+    border: 0;
+    border-top: 2px solid #333;
+    margin-bottom: 40px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    margin-bottom: 30px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.cell:nth-child(1), .cell:nth-child(2), .cell:nth-child(4), .cell:nth-child(5) {
+    border-right: 2px solid #333;
+    border-bottom: 2px solid #333;
+}
+
+.cell:nth-child(3), .cell:nth-child(6) {
+    border-bottom: 2px solid #333;
+}
+
+.cell:nth-child(7), .cell:nth-child(8) {
+    border-right: 2px solid #333;
+}
+
+#status {
+    height: 30px;
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#resetBtn {
+    padding: 8px 20px;
+    background: none;
+    border: 1px solid #333;
+    cursor: pointer;
+}
